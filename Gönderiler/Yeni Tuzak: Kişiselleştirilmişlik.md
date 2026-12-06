@@ -3,7 +3,7 @@
 06.12.2026
 DevCom Analiz: Yeni Tuzak: Kişiselleştirilmişlik
 
-Microsoft’un 2025 Nisan’da başvurusunu yapıp 29 Ekim 2026'da yayınladığı US 2026/0341309 A1 numaralı patentte kullanıcının izlediği canlı yayının kullanıcının kişisel verilerine göre eş zamanlı olarak değiştirilmesi hedefleniyor. Yani bir yayını yüz bin kişi izliyorsa aynı canlı yayının yüz bin farklı şekli olacak.
+Microsoft’un 2025 Nisan’da başvurusunu yapıp 29 Ekim 2026'da yayınladığı US 2026/0341309 A1 numaralı patentte kullanıcının izlediği canlı yayının kullanıcının kişisel verilerine göre eş zamanlı olarak değiştirilmesi hedefleniyor. Yani bir yayını yüz bin kişi izliyorsa aynı canlı yayının yüz bin farklı şekli olabilecek.
 
 Geçtiğimiz günlerde ise Google tarafından da benzer minvalde bir patent başvurusu haberi geldi [1]. Bu başvuruda ise kişinin kendisinin başrolde olduğu ve 24 saat süren kişiselleştirilmiş bir kanal hedefleniyor. Yani yapay zeka kişiye özel 7/24 içerik üretecek ve bu da televizyondan izlenebilir olacak. Bu sayede kullanıcılar kendilerine özel hazırlanan bu sonsuz içeriğin tadını çıkarabilecekler (!). Peki son dönemde iyice artan bu minvaldeki ilerlemeler bizi nereye götürüyor?
 
