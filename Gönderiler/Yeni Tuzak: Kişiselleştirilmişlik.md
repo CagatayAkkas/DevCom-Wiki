@@ -1,4 +1,4 @@
-()[https://github.com/CagatayAkkas/DevCom-Wiki/blob/main/G%C3%B6nderiler/G%C3%B6rseller/Yeni%20Tuzak%20Kis%CC%A7iselles%CC%A7tirilmis%CC%A7lik.jpeg]
+![](https://github.com/CagatayAkkas/DevCom-Wiki/blob/main/G%C3%B6nderiler/G%C3%B6rseller/Yeni%20Tuzak%20Kis%CC%A7iselles%CC%A7tirilmis%CC%A7lik.jpeg)
 
 06.12.2026
 DevCom Analiz: Yeni Tuzak: Kişiselleştirilmişlik
